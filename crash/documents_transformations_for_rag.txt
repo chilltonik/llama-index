@@ -1,0 +1,1 @@
+https://colab.research.google.com/gist/alejandro-ao/75d18a00f0fbe6bacb57083c210178a1/llamaindex-vector-stores.ipynb
